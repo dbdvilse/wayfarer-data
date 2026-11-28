@@ -49,6 +49,7 @@ table{border-collapse:collapse;width:100%}
 .s1{width:48px;height:48px}.s5{width:240px;height:240px}
 .snap .s1{width:32px;height:32px;border:0}
 .nopic{display:inline-block;width:48px;height:48px}
+.dim{color:var(--dim);font-size:.9rem}
 .pill{display:inline-block;background:#33281a;border:1px solid var(--edge);border-radius:10px;padding:0 .55rem;font-size:.85rem;color:var(--dim)}
 footer{max-width:1000px;margin:2rem auto;padding:1rem 1.2rem;color:var(--dim);border-top:1px solid var(--edge);font-size:.9rem}
 @media(max-width:700px){.banner{margin:.8rem .5rem 0;border-width:24px;border-image:url(wood_frame.png) 66 fill/24px stretch}}

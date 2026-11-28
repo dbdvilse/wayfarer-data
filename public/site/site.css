@@ -4,7 +4,7 @@
 body{margin:0;color:var(--text);font:17px/1.55 Georgia,'Times New Roman',serif;background:var(--bg) url(stone_tile.png)}
 a{color:var(--gold)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.3rem 1.5rem;padding:0 1.4rem;min-height:68px;background:#241a10 url(header_plate.png) center/100% 100% no-repeat;border-bottom:2px solid #0a0705;box-shadow:0 4px 14px rgba(0,0,0,.6)}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.3rem 1.5rem;padding:0 clamp(2rem,5vw,4.5rem);min-height:68px;background:#241a10 url(header_plate.png) center/100% 100% no-repeat;border-bottom:2px solid #0a0705;box-shadow:0 4px 14px rgba(0,0,0,.6)}
 .logo{font-family:Cinzel,Georgia,serif;font-size:1.65rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--gold);text-shadow:0 2px 3px #000}
 nav a{margin-left:1.3rem;text-decoration:none;color:var(--text);font-family:Cinzel,Georgia,serif;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.95rem;text-shadow:0 1px 2px #000}
 nav a.here,nav a:hover{color:var(--gold);border-bottom:2px solid var(--gold)}

@@ -28,12 +28,6 @@ h2{border-bottom:1px solid var(--edge);padding-bottom:.25rem;margin-top:2rem}
 .strip figure{flex:0 0 230px;margin:0;scroll-snap-align:start}
 .strip img{display:block;width:100%;height:auto;border:3px solid var(--edge);border-radius:8px;box-shadow:0 6px 16px rgba(0,0,0,.6)}
 .strip figcaption{color:var(--dim);font-size:.9rem;margin-top:.5rem}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;margin:1.5rem 0}
-.card{display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;color:var(--text);border-style:solid;border-width:22px 30px;border-image:url(wood_button.png) 30 40 fill/22px 30px stretch;padding:.2rem .3rem .6rem}
-.card:hover{filter:brightness(1.2)}
-.card b{font-family:Cinzel,Georgia,serif;color:var(--gold);font-size:1.4rem;letter-spacing:.06em;text-transform:uppercase;text-shadow:0 2px 2px #000}
-.card span{color:#d8cba8}
-.cardpic{height:128px;width:auto;max-width:100%;object-fit:contain;margin:.2rem 0 .4rem;image-rendering:auto;filter:drop-shadow(0 4px 6px #000)}
 .note,.crumb{color:var(--dim)}
 .filters{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}
 input,select{background:#1a130d;color:var(--text);border:2px solid var(--edge);border-radius:4px;padding:.55rem .75rem;font:inherit}
@@ -56,6 +50,10 @@ table{border-collapse:collapse;width:100%}
 .snap .s1{width:32px;height:32px;border:0}
 .nopic{display:inline-block;width:48px;height:48px}
 .dim{color:var(--dim);font-size:.9rem}
+.cards2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem;margin:1rem 0}
+.cards2 .panel{margin:0}
+.panel ul{margin:.4rem 0 .2rem 1.2rem;padding:0}
+.panel li{margin:.45rem 0}
 .pill{display:inline-block;background:#33281a;border:1px solid var(--edge);border-radius:10px;padding:0 .55rem;font-size:.85rem;color:var(--dim)}
 footer{max-width:1000px;margin:2rem auto;padding:1rem 1.2rem;color:var(--dim);border-top:1px solid var(--edge);font-size:.9rem}
 @media(max-width:700px){.banner{margin:.8rem .5rem 0;border-width:24px;border-image:url(wood_frame.png) 66 fill/24px stretch}}

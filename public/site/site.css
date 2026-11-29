@@ -32,6 +32,11 @@ h2{border-bottom:1px solid var(--edge);padding-bottom:.25rem;margin-top:2rem}
 .filters{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}
 input,select{background:#1a130d;color:var(--text);border:2px solid var(--edge);border-radius:4px;padding:.55rem .75rem;font:inherit}
 input{flex:1;min-width:12rem}
+.panel{overflow-x:auto}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;row-gap:.2rem}
+a.pill{text-decoration:none}
+.updated{color:var(--dim);margin-bottom:1.2rem}
+.summary{background:rgba(16,12,9,.7);border:1px solid var(--edge);border-radius:8px;padding:.2rem 1.2rem;margin:1rem 0}
 .panel{background:linear-gradient(rgba(16,12,9,.86),rgba(16,12,9,.86)),url(stone_panel.png);border:2px solid var(--edge);border-radius:6px;padding:.4rem .8rem;box-shadow:0 4px 14px rgba(0,0,0,.5)}
 table{border-collapse:collapse;width:100%}
 .list th{text-align:left;color:var(--gold);font-family:Cinzel,Georgia,serif;letter-spacing:.06em;border-bottom:2px solid var(--edge);padding:.5rem .4rem}

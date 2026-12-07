@@ -29,6 +29,7 @@ h2{border-bottom:1px solid var(--edge);padding-bottom:.25rem;margin-top:2rem}
 .strip img{display:block;width:100%;height:auto;border:3px solid var(--edge);border-radius:8px;box-shadow:0 6px 16px rgba(0,0,0,.6)}
 .strip figcaption{color:var(--dim);font-size:.9rem;margin-top:.5rem}
 .note,.crumb{color:var(--dim)}
+.lore{font-style:italic;color:var(--dim);margin:.2em 0 1em;max-width:36em}
 .filters{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}
 input,select{background:#1a130d;color:var(--text);border:2px solid var(--edge);border-radius:4px;padding:.55rem .75rem;font:inherit}
 input{flex:1;min-width:12rem}

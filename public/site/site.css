@@ -33,6 +33,10 @@ h2{border-bottom:1px solid var(--edge);padding-bottom:.25rem;margin-top:2rem}
 .howshot figcaption{color:var(--dim);font-size:.85rem;margin-top:.4rem}
 .howcrop{clear:both;margin:.8rem auto 1.2rem;max-width:485px;text-align:center}
 .howcrop.wide{max-width:640px}
+.howpair{clear:both;display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin:.8rem 0 1.2rem}
+.howpair figure{flex:1 1 260px;max-width:380px;margin:0;text-align:center}
+.howpair img{width:100%;height:auto;border:3px solid var(--edge);border-radius:8px;box-shadow:0 6px 16px rgba(0,0,0,.6)}
+.howpair figcaption{color:var(--dim);font-size:.85rem;margin-top:.4rem}
 .howcrop img{max-width:100%;height:auto;border:3px solid var(--edge);border-radius:8px;box-shadow:0 6px 16px rgba(0,0,0,.6)}
 .howcrop figcaption{color:var(--dim);font-size:.85rem;margin-top:.4rem}
 h2{clear:both}

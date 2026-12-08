@@ -31,6 +31,9 @@ h2{border-bottom:1px solid var(--edge);padding-bottom:.25rem;margin-top:2rem}
 .howshot{float:right;clear:right;width:210px;margin:.3rem 0 1rem 1.4rem}
 .howshot img{display:block;width:100%;height:auto;border:3px solid var(--edge);border-radius:8px;box-shadow:0 6px 16px rgba(0,0,0,.6)}
 .howshot figcaption{color:var(--dim);font-size:.85rem;margin-top:.4rem}
+.howcrop{clear:both;margin:.8rem auto 1.2rem;max-width:485px;text-align:center}
+.howcrop img{max-width:100%;height:auto;border:3px solid var(--edge);border-radius:8px;box-shadow:0 6px 16px rgba(0,0,0,.6)}
+.howcrop figcaption{color:var(--dim);font-size:.85rem;margin-top:.4rem}
 h2{clear:both}
 @media(max-width:560px){.howshot{float:none;margin:.6rem auto 1rem;width:min(70%,260px)}}
 .note,.crumb{color:var(--dim)}

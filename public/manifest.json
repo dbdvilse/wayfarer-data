@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "latest": "2026.12.08-2",
-  "url": "data/game-data-2026.12.08-2.json",
-  "sha256": "f7e9a52ab97137c3a8febeb210f5afdcf5f00cc0cf190a17b94346b4da0d2e36",
+  "latest": "2026.12.09-1",
+  "url": "data/game-data-2026.12.09-1.json",
+  "sha256": "e7d555b08117bc0e9889fd7f3013205212ff91ad3378a05875fe49ef1792c361",
   "bytes": 160790,
   "revoked": ["2026.10.20-2"],
   "signature": {
     "kid": "k1",
     "alg": "RS256",
-    "value": "YiItfGwD/uJC4UBFR3F02Ha94KY9hSjm1HZiu4nHVXdlildr+BTNIZ/RB+G7XbShLf8Z6XjevZr93Bn88GbCMVrC/b6Ndn4s/Trxgqkbf5lvdykZKC+7ILNtTrE0ap/oKnNlup04EH9ehChOq++NnX2g4VmpEivTioVq6m2u75mLkYvb6m6KGsYeYLjgUM3YnZZuHuhyRf+2XGcB42kDumWsZnPKQKPdIhmA2F4W9WpJmNBBHgmPvASE8IvHo73iweOqNLXh/ZNKTUc55uEVFNBI6aoB8J1SWk8XIf81SiR0t5WOHgbRYuscAy6TyOFwW0pHKEN2+xy8EP2MpRJ4/pWhwdaIlzRYnEXe+LIkPr7Qol5oWgzgOMVQkU2SMuIrrgVXRaTTeXNXx27eRrzGo2Em+uDm+yiugU4W0yBHdH2xCJKpqO56u944Hh3A1qYL91U9aHUz8xxcmH+Y1K1XQlolFwCD6MO8lLEiELM5xP0YTPrytyZ0JgVjBRpi2Yvw"
+    "value": "kNiTKGDg86d/fhH5dejhVzIH9MAaosCGKgbVZkDpo1swpzTsVRqg4k35iwtu9/SPyW6UL3TwjaWHZ+upK+2TY6gmsAKr82qmAUz55GD+4/OiTMPQwA9O+4hAWi2ewfko2v5oETQJ0/Amwhhc/J3uyco+UVuKUc7xBauAtP5ugqihRZ+ho2cgHJNotjQqHCCXJdPWGwa4vi6/C5ugfuRgrHDdj+nWEp24SNfpmA31Qsb6o/xQlC76v+NbPIvEXlo3T40riTZU4ObHi8UwlU3G3DVljmqmQC5PRkeeOo4Ic/XTFTNLRGy4WLPzFT6JsLNArXznQJMlD9gi8f6qse8udWvFYpP9PDvtX1ELvsUio5vKyPAvARa5exlitXC47kjDm8e9WqNgA+6kea6zhfuIv/Es3tKn7SgLhlJc/jB1YK4tG1F9VFRY4RRxfr0niDr6NoK3ZDb3E8TfqVpHP+T6KAA+INhvi2aKFIzynxDwjJXtDa2Q0UazP2GjdBJ+H5MT"
   }
 }
